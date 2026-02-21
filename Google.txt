@@ -1,0 +1,7 @@
+!
+! Title: Google
+! Description: Blocks all Domains added by Mabe1489.
+! Version: 1.0.14.62
+!
+!
+||doubleclick.net^
